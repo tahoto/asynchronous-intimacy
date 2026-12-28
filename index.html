@@ -76,6 +76,8 @@ body.intro.waiting #cue{animation:cue 2.4s ease-in-out infinite}
 @keyframes cue{0%,100%{opacity:.12}50%{opacity:.85}}
 @media(prefers-reduced-motion:reduce){body.intro.waiting #cue{animation:none;opacity:.7}}
 body{overflow-x:hidden}
+/* место кнопки занято всегда, чтобы текст не прыгал */
+#skip[hidden]{display:inline-block;visibility:hidden}
 #trace{width:100vw;margin-left:calc(50% - 50vw)}
 body.nobook #book{opacity:0}
 body.lost{overflow:hidden}
