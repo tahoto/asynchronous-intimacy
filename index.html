@@ -336,7 +336,7 @@ function render(n,auto=false){
  }
  controls();if(playing)tick()
 }
-play.onclick=()=>{if(index===finish)return intro();if(playing)return pause();if(queue.length){playing=true;controls();resume()}else render(heard===index?index+1:index,true)}
+play.onclick=()=>{if(index===finish)return intro();if(playing)return pause();if(queue.length){playing=true;controls();resume()}else render(heard===index&&mode.selectedIndex!==1?index+1:index,true)}
 skip.onclick=()=>{clearTimeout(timer);playing=true;tick()}
 el('prev').onclick=()=>render(index-1);el('next').onclick=()=>render(index+1)
 slider.oninput=()=>render(+slider.value);mode.onchange=()=>render(index,playing)
